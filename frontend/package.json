@@ -11,7 +11,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@grafana/faro-web-sdk": "^2.2.4",
+    "@grafana/faro-web-sdk": "^2.18.0",
     "@grafana/faro-web-tracing": "^2.2.4",
     "@tailwindcss/vite": "^4.2.1",
     "@tanstack/react-query": "^5.90.21",
